@@ -1,2 +1,3 @@
 # Projets-IA
 bot IA,  utilisation de l'IA  pour diverses taches
+programme qui permet d'analyser les commentaires d'une video YouTube grace a son lien URL afin de determiner si cette video est fiable, interessante et voir si la video est credible dans son domaine avant tout telechargement. ce programme python utilise les API gemini 2.5 et les API de Youtube po…
